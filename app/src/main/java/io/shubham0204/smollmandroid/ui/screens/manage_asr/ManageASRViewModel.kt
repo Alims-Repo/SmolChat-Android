@@ -33,6 +33,7 @@ data class ManageASRUIState(
 )
 
 sealed interface ManageASRUIEvent {
+
     data object EnableSpeech2Text : ManageASRUIEvent
 
     data object DisableSpeech2Text : ManageASRUIEvent
